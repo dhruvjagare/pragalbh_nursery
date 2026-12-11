@@ -1,0 +1,76 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Cormorant Garamond", Georgia, Cambria, "Times New Roman", serif;
+  --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+
+  --color-forest-950: #10241A;
+  --color-forest-900: #1B3B2B;
+  --color-forest-800: #254E3A;
+  --color-forest-700: #2F644B;
+
+  --color-sage-600: #557661;
+  --color-sage-500: #6B8E78;
+  --color-sage-400: #8DA897;
+  --color-sage-200: #DCE5DD;
+  --color-sage-100: #EDF2EE;
+
+  --color-cream-50: #FCFBF8;
+  --color-cream-100: #F8F5EE;
+  --color-cream-200: #EFE9DC;
+  --color-cream-300: #E2D9C5;
+
+  --color-earth-700: #4A3728;
+  --color-earth-600: #6E543E;
+  --color-earth-500: #8B6B4F;
+  --color-earth-400: #A66A46;
+}
+
+@layer base {
+  html {
+    overflow-x: clip;
+    font-family: var(--font-sans);
+  }
+
+  body {
+    overflow-x: clip;
+    background-color: var(--color-cream-100);
+    color: #1C2621;
+  }
+
+  h1, h2, h3, .font-editorial {
+    font-family: var(--font-serif);
+  }
+}
+
+/* Custom utility for fluid editorial headings */
+.heading-hero {
+  font-size: clamp(2.25rem, 5.2vw, 4.75rem);
+  line-height: 1.06;
+  letter-spacing: -0.02em;
+}
+
+.heading-section {
+  font-size: clamp(1.85rem, 3.6vw, 3.25rem);
+  line-height: 1.12;
+  letter-spacing: -0.015em;
+}
+
+/* Subtle scrollbar styling */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #F3EFE4;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #8DA897;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #1B3B2B;
+}
